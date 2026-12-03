@@ -1,1 +1,10 @@
-We have received an incident where multiple users are experiencing issues when exporting reports from SmartWorks. The report export completes successfully; however, when users open the generated Excel spreadsheet, no data is displayed and the file appears to be blank.
+We are currently investigating the issue reported with exporting reports from SmartWorks.
+
+Could you please provide the following details to help us assess the impact and prioritize the investigation?
+
+Number of impacted users
+Names of the affected users
+Criticality/impact of the issue
+Whether the issue is affecting all reports or only specific reports
+
+This information will help us determine the scope of the issue and expedite our troubleshooting efforts.
