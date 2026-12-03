@@ -1,4 +1,6 @@
-We have received an incident where Johno May and Ben Waples received emails intended for Wade Zancan and George Hunter. All users are present in the rep code file, but the intended recipients did not receive the emails.
- 
-This may indicate an email routing or rep code mapping issue, potentially exposing client information to unauthorized reps.
+We have received an incident where emails intended for Wade Zancan and George Hunter were delivered to Johno May and Ben Waples, respectively. The intended recipients did not receive the emails, despite all users being present in the rep code file.
+
+This may indicate an issue with rep code mapping or email routing, potentially resulting in the exposure of client information to unauthorized representatives.
+
+Screenshot attached for reference. Please investigate the issue and identify the root cause at the earliest.
  
