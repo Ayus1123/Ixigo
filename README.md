@@ -1,3 +1,1 @@
-We have multiple users having issues with Exporting reports in Smartworks, whenever they open the spreadsheet it doesn't really show anything.
-
-Attached is an example when they try to run a report, the excel file doesn't show any data.
+We have received an incident where multiple users are experiencing issues when exporting reports from SmartWorks. The report export completes successfully; however, when users open the generated Excel spreadsheet, no data is displayed and the file appears to be blank.
