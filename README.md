@@ -1,1 +1,1 @@
-Could you please confirm whether this is a known issue so that we can inform the affected users accordingly? Additionally, please let us know if there is a workaround available
+Hi we already emailed user so could you please revert on mail we also added smartworks team their
