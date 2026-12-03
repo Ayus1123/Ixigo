@@ -1,2 +1,1 @@
-Please post to SW for CA, CWS and CFS as well as the AW Rep Portal for the Pershing BDs (PBDs). This can go up ASAP and be taken down tomorrow morning. 
-*Note: This does not need to be posted to AW Client Portal. Not for CIS/Pinweb.*
+During today’s NOC call, there was a proposal to clean-up DNS records that may still be lingering from the SWITCH (on-prem) datacenter. I was able to write a script that exported all of the zones (including reverse lookup zones) and export all of the records (including sub-domains) into a CSV file.  I ran the script against one.ad and then ceteracorp.com.  Attached are the combined exports of both in CSV format.  It’s a starting point for the effort for whoever wants to undertake it.
