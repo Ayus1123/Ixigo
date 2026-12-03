@@ -1,1 +1,1 @@
-Hi we already emailed user so could you please revert on mail we also added smartworks team their
+We have already reached out to the user via email. Could you please respond to that email thread? We have also included the SmartWorks team
