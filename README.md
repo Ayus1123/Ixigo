@@ -1,1 +1,3 @@
-During today’s NOC call, there was a proposal to clean-up DNS records that may still be lingering from the SWITCH (on-prem) datacenter. I was able to write a script that exported all of the zones (including reverse lookup zones) and export all of the records (including sub-domains) into a CSV file.  I ran the script against one.ad and then ceteracorp.com.  Attached are the combined exports of both in CSV format.  It’s a starting point for the effort for whoever wants to undertake it.
+We have multiple users having issues with Exporting reports in Smartworks, whenever they open the spreadsheet it doesn't really show anything.
+
+Attached is an example when they try to run a report, the excel file doesn't show any data.
