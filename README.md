@@ -1,2 +1,7 @@
-A rep reported missing data, and the investigation identified a Glue Job issue as the root cause.
- A fix has been tested in QA and now requires manual deployment to Production.
+Hi @Andrii Aloshyn,
+
+We have created a p3 to track this.
+
+Hi @ML-Cetera-IT DevOps / @ML-Cetera-CloudEng Team,
+
+Could you please assist here.
